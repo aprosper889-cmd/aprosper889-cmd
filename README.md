@@ -26,6 +26,7 @@
 - 🧭 **[Alien Command](https://pros98.github.io/Pros98/alien-command/)** : la vitrine de mon centre de commandement.
 - 🚘 **[Fiche véhicule](https://pros98.github.io/Pros98/auto/)** : achat, estimation et bénéfice d'une voiture.
 - 🎩 **[Chauffeur privé](https://pros98.github.io/Pros98/chauffeur/)** : exemple de calcul du prix d'une course.
+- 🌈 **[Zuno — La pluie de graines](https://aprosper889-cmd.github.io/zuno-jeu/)** : mon jeu pour enfants, attrape les graines de couleur.
 - 🌱 **[Zuno, Épisode 1](https://pros98.github.io/Pros98/zuno/)** : ma série animée pour enfants.
 
 ### 🪐 Mes règles de pilote
