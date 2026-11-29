@@ -23,6 +23,7 @@
 ### 🎮 À essayer
 
 - 🛸 **[Alien Pilot](https://aprosper889-cmd.github.io/alien-pilot/)** : mon mini-jeu. Attrape les étoiles d'or, évite les astéroïdes.
+- 📚 **[P.A Shop](https://p-ashop-store.myshopify.com)** : ma librairie en ligne, des livres pour toutes les générations.
 - 🧭 **[Alien Command](https://pros98.github.io/Pros98/alien-command/)** : la vitrine de mon centre de commandement.
 - 🚘 **[Fiche véhicule](https://pros98.github.io/Pros98/auto/)** : achat, estimation et bénéfice d'une voiture.
 - 🎩 **[Chauffeur privé](https://pros98.github.io/Pros98/chauffeur/)** : exemple de calcul du prix d'une course.
