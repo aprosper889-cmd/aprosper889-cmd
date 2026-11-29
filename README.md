@@ -6,6 +6,9 @@
 
 **Mode perso activé.** Ici, pas de costume : de la musique, des voitures, des idées un peu folles et du code pour le fun.
 
+> 🧙‍♂️ *« Apprenti codeur, comme apprenti sorcier. »* 😂<br>
+> <sub>— Prosper · © 2026 Prosper, tous droits réservés (les rires aussi)</sub>
+
 </div>
 
 ---
