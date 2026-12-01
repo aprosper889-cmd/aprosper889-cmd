@@ -61,6 +61,17 @@
 - Je range mes fichiers dans une « Master Library » de 108 dossiers. Oui, 108.
 - Ma devise : *Think beyond. Create differently. Build your legacy.*
 
+## Mon activité sur GitHub
+
+<div align="center">
+
+[![Streak](https://streak-stats.demolab.com?user=aprosper889-cmd&theme=dark&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=fr)](https://github.com/aprosper889-cmd)
+
+[![Statistiques](https://github-readme-stats.vercel.app/api?username=aprosper889-cmd&show_icons=true&theme=dark&hide_border=true&locale=fr&count_private=true)](https://github.com/aprosper889-cmd)
+[![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=aprosper889-cmd&layout=compact&theme=dark&hide_border=true&locale=fr)](https://github.com/aprosper889-cmd)
+
+</div>
+
 ---
 
 <div align="center">
