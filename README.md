@@ -39,6 +39,7 @@
 
 **Aussi :**
 
+- 📖 **[L'éveil de conscience](https://pros98.github.io/Pros98/lecture-ytbys768/)** : mon premier livre, à feuilleter en français et en anglais. Lecture privée : le mot de passe se donne sur invitation.
 - 📚 **[P.A Shop](https://p-ashop-store.myshopify.com)** : ma librairie en ligne, des livres pour toutes les générations.
 - 🧭 **[Alien Command](https://pros98.github.io/Pros98/alien-command/)** : la vitrine de mon centre de commandement.
 - 🚘 **[Fiche véhicule](https://pros98.github.io/Pros98/auto/)** : achat, estimation et bénéfice d'une voiture.
