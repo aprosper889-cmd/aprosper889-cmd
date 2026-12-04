@@ -26,7 +26,7 @@
 | 🌈 **[Zuno — La pluie de graines](https://pros98.github.io/Pros98/zuno-jeu/)** | Attrape les graines de couleur (10 niveaux). | 4 à 8 ans |
 | 🌱 **[Zuno, Épisode 1](https://pros98.github.io/Pros98/zuno/)** | Ma série animée interactive pour enfants. | Enfants |
 
-> 📲 Pour l'installer : ouvre le lien sur ton téléphone → *Partager* → **Sur l'écran d'accueil** (iPhone) ou menu ⋮ → **Installer l'application** (Android).
+> ⬇️ Pour l'installer : ouvre le lien sur ton téléphone → *Partager* → **Sur l'écran d'accueil** (iPhone) ou menu ⋮ → **Installer l'application** (Android).
 
 ### 🛡️ Mes applications
 
